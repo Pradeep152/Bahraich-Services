@@ -1,10 +1,10 @@
 <!DOCTYPE html><html>
 <head>
-<title>Bahraich Local Services</title><style>
+<title>Bahraich Services</title><style>
 body{
 font-family:sans-serif;
 margin:0;
-background:#f2f2f2;
+background:#eef2f7;
 }
 
 .header{
@@ -12,15 +12,28 @@ background:#0a7cff;
 color:white;
 padding:15px;
 text-align:center;
-font-size:20px;
+font-size:22px;
+font-weight:bold;
+}
+
+.search{
+padding:10px;
+text-align:center;
+}
+
+input{
+padding:10px;
+width:80%;
+border-radius:5px;
+border:1px solid #ccc;
 }
 
 .card{
 background:white;
-margin:10px;
+margin:15px;
 padding:10px;
 border-radius:10px;
-box-shadow:0 0 5px gray;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
 }
 
 img{
@@ -29,7 +42,7 @@ border-radius:10px;
 }
 
 button{
-background:green;
+background:#0a7cff;
 color:white;
 padding:10px;
 border:none;
@@ -38,14 +51,12 @@ margin-top:5px;
 width:100%;
 }
 
-input{
-width:90%;
+.section{
 padding:10px;
-margin:5px;
-border-radius:5px;
-border:1px solid #ccc;
 }
-</style></head><body><div class="header">Bahraich Local Services</div><!-- Vendor Profiles --><div class="card">
+</style></head><body><div class="header">Bahraich Local Services</div><div class="search">
+<input type="text" placeholder="Search service...">
+</div><div class="card">
 <img src="https://via.placeholder.com/300">
 <h3>Ramesh Plumber</h3>
 <p>Experience: 5 Years</p>
@@ -59,14 +70,34 @@ border:1px solid #ccc;
 <p>Area: Nanpara</p>
 <p>Starting Price: ₹300</p>
 <button onclick="hire('Suresh Electrician','Electrician')">Hire Now</button>
-</div><!-- Vendor Registration --><h3 style="text-align:center;">Vendor Registration</h3><center>
-<input type="text" id="vname" placeholder="Name"><br>
-<input type="text" id="vwork" placeholder="Work Type"><br>
-<input type="text" id="vexp" placeholder="Experience"><br>
-<input type="text" id="vprice" placeholder="Price"><br>
-<input type="text" id="vphone" placeholder="Phone"><br><button onclick="vendor()">Register</button>
+</div><div class="section">
+<h3>Vendor Registration</h3><input type="text" id="vname" placeholder="Name"><br><br>
+<input type="text" id="vwork" placeholder="Work Type"><br><br>
+<input type="text" id="vexp" placeholder="Experience"><br><br>
+<input type="text" id="vprice" placeholder="Price"><br><br>
+<input type="text" id="vphone" placeholder="Phone"><br><br>
 
-</center><script>
+<button onclick="vendor()">Register</button>
+
+</div><div class="section">
+<h3>About App</h3>
+<p>
+Bahraich Local Services ek digital platform hai jahan aap ghar baithe 
+Plumber, Electrician, Carpenter, Mechanic, Teacher, Labour jaise 
+services easily hire kar sakte hain.
+</p>
+</div><div class="section">
+<h3>Contact</h3>
+<p>Phone: 9695243488</p>
+<p>Email: pventerprises.brh@gmail.com</p>
+<p>Address: Bahraich 271801, Uttar Pradesh</p>
+</div><div class="section">
+<h3>Disclaimer</h3>
+<p>
+Ye platform sirf vendors aur customers ko connect karta hai.
+Service ki quality aur payment directly vendor aur customer ke beech hogi.
+</p>
+</div><script>
 
 function hire(name,service){
 var msg = "New Booking:%0AVendor: "+name+
